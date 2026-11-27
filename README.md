@@ -107,5 +107,5 @@ https://www.figma.com/proto/zAKeEeDvDbtw3HG4X0evmA/Colour-Palatte?node-id=0-1&t=
 
 🏫  **Kamaraj College**
 
-✨ *Designed with creativity, colours, and passion!* 💖
+✨ **Designed with creativity, colours, and passion!** 💖
 
